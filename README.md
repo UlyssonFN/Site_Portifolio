@@ -7,8 +7,8 @@ O projeto também inclui páginas comerciais para o Sistema PDV DataStock e Powe
 ## Funcionalidades
 
 - Página institucional com serviços, projetos, depoimentos e formulário de contato.
-- Portfólio com projetos categorizados por BI, logística e automação.
-- Filtros e modais com detalhes dos projetos apresentados.
+- Portfólio com projetos de BI, logística e automação, além de uma seção de projetos pessoais com links para o GitHub e o LinkedIn.
+- Filtros e detalhes dos projetos profissionais com imagens de demonstração quando disponíveis.
 - Página comercial do Sistema PDV DataStock, com recursos, planos, FAQ e chamadas para contato.
 - Página comercial de serviços de visualização e Power BI.
 - Anne OS Kids com login de perfis, desktop, janelas, configurações, aplicativos educativos, jogos e conquistas.
@@ -30,7 +30,10 @@ As tecnologias citadas nas páginas comerciais, como Python, Streamlit, SQLite, 
 ```text
 .
 ├── index.html                 # Página institucional
-├── portfolio.html             # Portfólio e filtros de projetos
+├── portfolio.html             # Portfólio e demonstração do Anne OS Kids
+├── portfolio.css              # Estilos do portfólio
+├── js/portfolio-projects.js   # Catálogo de projetos e links
+├── js/portfolio.js            # Filtros e detalhes dos projetos
 ├── pdv.html                   # Apresentação do Sistema PDV
 ├── powerbi.html               # Apresentação dos serviços de Power BI
 ├── anne.html                  # Anne OS Kids
