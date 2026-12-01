@@ -244,25 +244,11 @@ const portfolioProjects = [
 
 const personalProjects = [
   {
-    title: "PyQuest",
-    category: "Educação · Streamlit",
-    description: "Plataforma gamificada para aprender Python com exercícios, missões e acompanhamento de progresso.",
-    href: "https://github.com/UlyssonFN/PyQuest",
-    linkLabel: "Ver repositório"
-  },
-  {
     title: "Sistema de Contas a Pagar",
     category: "Finanças · Python e SQLite",
     description: "Aplicativo desktop para acompanhar vencimentos, registrar pagamentos e receber notificações de contas pendentes.",
     href: "https://github.com/UlyssonFN/Sistema_de_Contas_a_Pagar_com_Notificacao",
     linkLabel: "Ver repositório"
-  },
-  {
-    title: "Sistema de Gestão de Frota",
-    category: "Logística · Streamlit e SQLite",
-    description: "Sistema de checklists de veículos com aprovação do supervisor e acompanhamento de solicitações de manutenção.",
-    href: "https://pt.linkedin.com/posts/ulysson-fontenele-nobre-287a26125_sistema-de-gest%C3%A3o-de-frota-saas-claude-activity-7492782887394754560-Xmy_",
-    linkLabel: "Ver publicação no LinkedIn"
   },
   {
     title: "Mini Projetos Indústria 2026",

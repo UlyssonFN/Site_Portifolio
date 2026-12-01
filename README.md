@@ -7,7 +7,8 @@ O projeto também inclui páginas comerciais para o Sistema PDV DataStock e Powe
 ## Funcionalidades
 
 - Página institucional com serviços, projetos, depoimentos e formulário de contato.
-- Portfólio com projetos de BI, logística e automação, além de uma seção de projetos pessoais com links para o GitHub e o LinkedIn.
+- Portfólio com projetos de BI, logística e automação, além de projetos pessoais com links para o código no GitHub.
+- Seção de sistemas desenvolvidos com apoio de IA, com o Sistema PDV DataStock em destaque e links para os projetos disponíveis.
 - Filtros e detalhes dos projetos profissionais com imagens de demonstração quando disponíveis.
 - Página comercial do Sistema PDV DataStock, com recursos, planos, FAQ e chamadas para contato.
 - Página comercial de serviços de visualização e Power BI.

@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site-theme.css">
   <link rel="stylesheet" href="portfolio.css">
   <script src="js/portfolio-projects.js" defer></script>
   <script src="js/portfolio.js" defer></script>
@@ -17,7 +18,7 @@
   <header class="site-header">
     <nav class="shell nav" aria-label="Navegação principal">
       <a class="brand" href="index.html" aria-label="DataStock, início">
-        <span class="brand-icon" aria-hidden="true">📊</span>
+        <span class="site-mark" aria-hidden="true"><i></i><i></i><i></i></span>
         <span>Data<span class="brand-accent">Stock</span></span>
       </a>
       <ul class="nav-links">
@@ -38,7 +39,8 @@
           <p class="hero-description">Conheça os projetos de Ulysson Fontenele Nobre em inteligência de negócios, operações logísticas e desenvolvimento de sistemas.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projetos">Explorar projetos profissionais</a>
-            <a class="button button-secondary" href="#projetos-pessoais">Ver projetos pessoais</a>
+            <a class="button button-secondary" href="#projetos-com-ia">Ver sistemas com IA</a>
+            <a class="button button-text" href="#projetos-pessoais">Ver projetos pessoais</a>
           </div>
         </div>
 
@@ -64,6 +66,81 @@
       </div>
     </section>
 
+    <section class="ai-projects shell" id="projetos-com-ia" aria-labelledby="ai-title">
+      <div class="catalog-heading">
+        <div>
+          <h2 id="ai-title">Sistemas desenvolvidos com apoio de IA</h2>
+          <p>Aplicações para vendas, logística, atendimento e ensino.</p>
+        </div>
+        <a class="button button-secondary" href="https://github.com/UlyssonFN/Projetos-com-IA">Ver vitrine no GitHub</a>
+      </div>
+
+      <div class="ai-grid site-project-grid">
+        <article class="project" id="pdv-datastock" aria-labelledby="pdv-title">
+          <a class="project-media" href="DashPDV.png" target="_blank" rel="noopener" aria-label="Ampliar a captura de PDV DataStock">
+            <img src="DashPDV.png" width="1852" height="857" alt="Painel do PDV DataStock com indicadores de vendas, formas de pagamento e margem" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <p class="project-status">Publicado online</p>
+            <h3 class="project-title" id="pdv-title">PDV DataStock</h3>
+            <p class="project-description">Frente de caixa, estoque e relatórios de vendas em um sistema online.</p>
+            <div class="project-actions">
+              <a class="button button-primary" href="https://app.datastockbi.com.br/">Acessar o PDV</a>
+              <a class="project-button" href="pdv.html">Recursos e planos</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" id="gestaofrota">
+          <a class="project-media" href="assets/portfolio/gestaofrota.jpg" target="_blank" rel="noopener" aria-label="Ampliar a captura de GestãoFrota">
+            <img src="assets/portfolio/gestaofrota.jpg" width="980" height="645" alt="Painel de frota com veículos ativos, quilometragem e abastecimentos" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <p class="project-category">Gestão de frota</p>
+            <h3 class="project-title">GestãoFrota</h3>
+            <p class="project-description">Acompanha veículos, abastecimentos, checklists e manutenções.</p>
+            <a class="project-button" href="https://github.com/UlyssonFN/Projetos-com-IA#gest%C3%A3ofrota">Ver projeto</a>
+          </div>
+        </article>
+
+        <article class="project" id="wms-control">
+          <a class="project-media" href="assets/portfolio/wms-control.jpg" target="_blank" rel="noopener" aria-label="Ampliar a captura de WMS Control">
+            <img src="assets/portfolio/wms-control.jpg" width="1280" height="720" alt="Tela do WMS com produtos, estoque e saldo disponível" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <p class="project-kind">Em desenvolvimento</p>
+            <h3 class="project-title">WMS Control</h3>
+            <p class="project-description">Endereçamento, reserva de estoque e separação de pedidos no armazém.</p>
+            <a class="project-button" href="https://github.com/UlyssonFN/Projetos-com-IA#wms-control">Ver projeto</a>
+          </div>
+        </article>
+
+        <article class="project" id="snackbox">
+          <a class="project-media" href="assets/portfolio/snackbox.jpg" target="_blank" rel="noopener" aria-label="Ampliar a captura de SnackBox">
+            <img src="assets/portfolio/snackbox.jpg" width="1280" height="720" alt="Cardápio do SnackBox com categorias e preços de demonstração" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <p class="project-kind">Projeto local</p>
+            <h3 class="project-title">SnackBox</h3>
+            <p class="project-description">Cardápio, carrinho e painel de pedidos para lanchonetes.</p>
+            <a class="project-button" href="https://github.com/UlyssonFN/Projetos-com-IA#snackbox">Ver projeto</a>
+          </div>
+        </article>
+
+        <article class="project" id="pyquest">
+          <a class="project-media" href="assets/portfolio/pyquest-jornada.jpg" target="_blank" rel="noopener" aria-label="Ampliar a captura de PyQuest">
+            <img src="assets/portfolio/pyquest-jornada.jpg" width="1280" height="720" alt="Mapa de aprendizagem do PyQuest com módulos de Python" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <p class="project-category">Educação</p>
+            <h3 class="project-title">PyQuest</h3>
+            <p class="project-description">Aulas, exercícios e missões para aprender Python e acompanhar o progresso.</p>
+            <a class="project-button" href="https://github.com/UlyssonFN/Projetos-com-IA#pyquest">Ver projeto</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="catalog shell" id="projetos" aria-labelledby="catalog-title">
       <div class="catalog-heading">
         <div>
@@ -78,7 +155,7 @@
         <button type="button" data-category="Logística" aria-pressed="false">Logística</button>
         <button type="button" data-category="Automação" aria-pressed="false">Automação</button>
       </div>
-      <div class="project-grid" id="project-grid"></div>
+      <div class="project-grid site-project-grid" id="project-grid"></div>
       <noscript><p>Ative o JavaScript no navegador para explorar os projetos profissionais.</p></noscript>
     </section>
 
@@ -90,7 +167,7 @@
         </div>
         <a class="button button-secondary" href="https://github.com/UlyssonFN">Perfil no GitHub</a>
       </div>
-      <div class="personal-grid" id="personal-grid"></div>
+      <div class="personal-grid site-project-grid" id="personal-grid"></div>
     </section>
 
     <section class="contact-panel shell" aria-labelledby="contact-title">
@@ -105,7 +182,7 @@
   <footer class="site-footer">
     <div class="shell footer-layout">
       <a class="brand" href="index.html" aria-label="DataStock, início">
-        <span class="brand-icon" aria-hidden="true">📊</span>
+        <span class="site-mark" aria-hidden="true"><i></i><i></i><i></i></span>
         <span>Data<span class="brand-accent">Stock</span></span>
       </a>
       <p>DataStock Soluções Inteligentes · Ceará, Brasil</p>
